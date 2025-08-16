@@ -1,0 +1,603 @@
+{
+  "analysis_overview": {
+    "total_files_analyzed": 8,
+    "unique_segments_found": 29,
+    "total_segments_processed": 416,
+    "complexity_distribution": {
+      "Simple": 4,
+      "Medium": 2,
+      "Complex": 2
+    }
+  },
+  "segment_frequency": {
+    "REF": 72,
+    "PO1": 67,
+    "CTP": 65,
+    "PID": 65,
+    "PER": 15,
+    "N9": 14,
+    "MSG": 14,
+    "N1": 9,
+    "N3": 9,
+    "N4": 9,
+    "ST": 8,
+    "BEG": 8,
+    "AMT": 8,
+    "SE": 8,
+    "CUR": 7,
+    "DTM": 7,
+    "TD5": 7,
+    "ITD": 6,
+    "CTT": 4,
+    "ISA": 2,
+    "GS": 2,
+    "GE": 2,
+    "IEA": 2,
+    "TAX": 1,
+    "N2": 1,
+    "MEA": 1,
+    "IT8": 1,
+    "SCH": 1,
+    "FOB": 1
+  },
+  "critical_segments_analysis": {
+    "BEG": {
+      "description": "Purchase Order Header",
+      "total_occurrences": 8,
+      "appears_in_files": true,
+      "criticality": "HIGH"
+    },
+    "PO1": {
+      "description": "Line Item Details",
+      "total_occurrences": 67,
+      "appears_in_files": true,
+      "criticality": "HIGH"
+    },
+    "N1": {
+      "description": "Name/Address",
+      "total_occurrences": 9,
+      "appears_in_files": true,
+      "criticality": "MEDIUM"
+    },
+    "DTM": {
+      "description": "Date/Time Reference",
+      "total_occurrences": 7,
+      "appears_in_files": true,
+      "criticality": "MEDIUM"
+    },
+    "ITD": {
+      "description": "Terms of Sale",
+      "total_occurrences": 6,
+      "appears_in_files": true,
+      "criticality": "MEDIUM"
+    },
+    "AMT": {
+      "description": "Monetary Amount",
+      "total_occurrences": 8,
+      "appears_in_files": true,
+      "criticality": "MEDIUM"
+    },
+    "CTT": {
+      "description": "Transaction Totals",
+      "total_occurrences": 4,
+      "appears_in_files": true,
+      "criticality": "MEDIUM"
+    }
+  },
+  "parsing_recommendations": {
+    "always_parse": [
+      {
+        "segment": "REF",
+        "description": "Segment REF - Referenceidentificationqualifier 01",
+        "frequency": "900.0%"
+      },
+      {
+        "segment": "CUR",
+        "description": "Segment CUR - Entityidentifiercode 01",
+        "frequency": "87.5%"
+      },
+      {
+        "segment": "DTM",
+        "description": "Date/Time Reference",
+        "frequency": "87.5%"
+      },
+      {
+        "segment": "TD5",
+        "description": "Segment TD5 - Routingsequencecode 01",
+        "frequency": "87.5%"
+      },
+      {
+        "segment": "PO1",
+        "description": "Baseline Item Data",
+        "frequency": "837.5%"
+      },
+      {
+        "segment": "CTP",
+        "description": "Segment CTP - Classoftradecode 01",
+        "frequency": "812.5%"
+      },
+      {
+        "segment": "PID",
+        "description": "Segment PID - Itemdescriptiontype 01",
+        "frequency": "812.5%"
+      },
+      {
+        "segment": "PER",
+        "description": "Segment PER - Contactfunctioncode 01",
+        "frequency": "187.5%"
+      },
+      {
+        "segment": "N9",
+        "description": "Segment N9 - Referenceidentificationqualifier 01",
+        "frequency": "175.0%"
+      },
+      {
+        "segment": "MSG",
+        "description": "Segment MSG - Freeformmessagetext 01",
+        "frequency": "175.0%"
+      },
+      {
+        "segment": "N1",
+        "description": "Party Identification",
+        "frequency": "112.5%"
+      },
+      {
+        "segment": "N3",
+        "description": "Segment N3 - Addressinformation 01",
+        "frequency": "112.5%"
+      },
+      {
+        "segment": "N4",
+        "description": "Segment N4 - Cityname 01",
+        "frequency": "112.5%"
+      },
+      {
+        "segment": "ST",
+        "description": "Transaction Set Header",
+        "frequency": "100.0%"
+      },
+      {
+        "segment": "BEG",
+        "description": "Beginning Segment for Purchase Order",
+        "frequency": "100.0%"
+      },
+      {
+        "segment": "AMT",
+        "description": "Monetary Amount Information",
+        "frequency": "100.0%"
+      },
+      {
+        "segment": "SE",
+        "description": "Transaction Set Trailer",
+        "frequency": "100.0%"
+      }
+    ],
+    "conditionally_parse": [
+      {
+        "segment": "ITD",
+        "description": "Segment ITD - Termstypecode 01",
+        "frequency": "75.0%"
+      },
+      {
+        "segment": "CTT",
+        "description": "Transaction Totals",
+        "frequency": "50.0%"
+      }
+    ],
+    "optional_parse": [
+      {
+        "segment": "ISA",
+        "description": "Unknown",
+        "frequency": "25.0%"
+      },
+      {
+        "segment": "GS",
+        "description": "Unknown",
+        "frequency": "25.0%"
+      },
+      {
+        "segment": "GE",
+        "description": "Unknown",
+        "frequency": "25.0%"
+      },
+      {
+        "segment": "IEA",
+        "description": "Unknown",
+        "frequency": "25.0%"
+      },
+      {
+        "segment": "TAX",
+        "description": "Segment TAX - Taxidentificationnumber 01",
+        "frequency": "12.5%"
+      },
+      {
+        "segment": "N2",
+        "description": "Segment N2 - Name 01",
+        "frequency": "12.5%"
+      },
+      {
+        "segment": "MEA",
+        "description": "Segment MEA - Measurementreferenceidcode 01",
+        "frequency": "12.5%"
+      },
+      {
+        "segment": "IT8",
+        "description": "Segment IT8 - Salesrequirementcode 01",
+        "frequency": "12.5%"
+      },
+      {
+        "segment": "SCH",
+        "description": "Segment SCH - Quantity 01",
+        "frequency": "12.5%"
+      },
+      {
+        "segment": "FOB",
+        "description": "Segment FOB - Shipmentmethodofpayment 01",
+        "frequency": "12.5%"
+      }
+    ],
+    "segment_priorities": {
+      "ST": "MEDIUM",
+      "BEG": "HIGH",
+      "CUR": "MEDIUM",
+      "REF": "MEDIUM",
+      "PER": "MEDIUM",
+      "ITD": "HIGH",
+      "DTM": "HIGH",
+      "TD5": "MEDIUM",
+      "N9": "MEDIUM",
+      "MSG": "MEDIUM",
+      "N1": "HIGH",
+      "N3": "MEDIUM",
+      "N4": "MEDIUM",
+      "PO1": "HIGH",
+      "CTP": "MEDIUM",
+      "PID": "MEDIUM",
+      "AMT": "HIGH",
+      "SE": "MEDIUM",
+      "CTT": "HIGH",
+      "ISA": "LOW",
+      "GS": "LOW",
+      "TAX": "LOW",
+      "N2": "LOW",
+      "MEA": "LOW",
+      "IT8": "LOW",
+      "SCH": "LOW",
+      "GE": "LOW",
+      "IEA": "LOW",
+      "FOB": "LOW"
+    }
+  },
+  "prompt_optimization_insights": {
+    "data_extraction_priorities": {
+      "po_number": {
+        "availability": "100.0%",
+        "priority": "HIGH"
+      },
+      "po_date": {
+        "availability": "100.0%",
+        "priority": "HIGH"
+      },
+      "total_amount": {
+        "availability": "100.0%",
+        "priority": "HIGH"
+      },
+      "buyer_name": {
+        "availability": "12.5%",
+        "priority": "LOW"
+      }
+    },
+    "common_data_patterns": {
+      "average_line_items_per_po": 8.4,
+      "average_segments_per_file": 52.0,
+      "most_common_segments": [
+        [
+          "ST",
+          8
+        ],
+        [
+          "BEG",
+          8
+        ],
+        [
+          "PER",
+          8
+        ],
+        [
+          "N1",
+          8
+        ],
+        [
+          "N3",
+          8
+        ],
+        [
+          "N4",
+          8
+        ],
+        [
+          "PO1",
+          8
+        ],
+        [
+          "AMT",
+          8
+        ],
+        [
+          "SE",
+          8
+        ],
+        [
+          "CUR",
+          7
+        ]
+      ]
+    },
+    "validation_requirements": {},
+    "complexity_handling": {}
+  },
+  "detailed_file_analysis": {
+    "4.txt": {
+      "total_segments": 24,
+      "line_items": 1,
+      "key_segments": [
+        "ST",
+        "BEG",
+        "CUR",
+        "REF",
+        "PER",
+        "ITD",
+        "DTM",
+        "TD5",
+        "N9",
+        "MSG",
+        "N1",
+        "N3",
+        "N4",
+        "PO1",
+        "CTP",
+        "PID",
+        "AMT",
+        "SE"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": false,
+        "has_amounts": true,
+        "has_delivery_info": true
+      }
+    },
+    "5.txt": {
+      "total_segments": 27,
+      "line_items": 2,
+      "key_segments": [
+        "ST",
+        "BEG",
+        "CUR",
+        "REF",
+        "PER",
+        "ITD",
+        "DTM",
+        "TD5",
+        "N9",
+        "MSG",
+        "N1",
+        "N3",
+        "N4",
+        "PO1",
+        "CTP",
+        "PID",
+        "CTT",
+        "AMT",
+        "SE"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": false,
+        "has_amounts": true,
+        "has_delivery_info": true
+      }
+    },
+    "6.txt": {
+      "total_segments": 134,
+      "line_items": 29,
+      "key_segments": [
+        "ST",
+        "BEG",
+        "CUR",
+        "REF",
+        "PER",
+        "ITD",
+        "DTM",
+        "TD5",
+        "N9",
+        "MSG",
+        "N1",
+        "N3",
+        "N4",
+        "PO1",
+        "CTP",
+        "PID",
+        "AMT",
+        "SE"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": false,
+        "has_amounts": true,
+        "has_delivery_info": true
+      }
+    },
+    "7.txt": {
+      "total_segments": 134,
+      "line_items": 29,
+      "key_segments": [
+        "ST",
+        "BEG",
+        "CUR",
+        "REF",
+        "PER",
+        "ITD",
+        "DTM",
+        "TD5",
+        "N9",
+        "MSG",
+        "N1",
+        "N3",
+        "N4",
+        "PO1",
+        "CTP",
+        "PID",
+        "AMT",
+        "SE"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": false,
+        "has_amounts": true,
+        "has_delivery_info": true
+      }
+    },
+    "850_v1.txt": {
+      "total_segments": 19,
+      "line_items": 1,
+      "key_segments": [
+        "ISA",
+        "GS",
+        "ST",
+        "BEG",
+        "PER",
+        "TAX",
+        "N1",
+        "N2",
+        "N3",
+        "N4",
+        "PO1",
+        "MEA",
+        "IT8",
+        "SCH",
+        "CTT",
+        "AMT",
+        "SE",
+        "GE",
+        "IEA"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": true,
+        "has_amounts": true,
+        "has_delivery_info": false
+      }
+    },
+    "850_v2.txt": {
+      "total_segments": 26,
+      "line_items": 1,
+      "key_segments": [
+        "ISA",
+        "GS",
+        "ST",
+        "BEG",
+        "CUR",
+        "REF",
+        "PER",
+        "FOB",
+        "DTM",
+        "TD5",
+        "N9",
+        "MSG",
+        "N1",
+        "N3",
+        "N4",
+        "PO1",
+        "CTT",
+        "AMT",
+        "SE",
+        "GE",
+        "IEA"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": false,
+        "has_amounts": true,
+        "has_delivery_info": false
+      }
+    },
+    "bc2d72b4af884198864cd77ad5675dc7.txt": {
+      "total_segments": 23,
+      "line_items": 1,
+      "key_segments": [
+        "ST",
+        "BEG",
+        "CUR",
+        "REF",
+        "PER",
+        "ITD",
+        "DTM",
+        "TD5",
+        "N9",
+        "MSG",
+        "N1",
+        "N3",
+        "N4",
+        "PO1",
+        "CTP",
+        "PID",
+        "CTT",
+        "AMT",
+        "SE"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": false,
+        "has_amounts": true,
+        "has_delivery_info": true
+      }
+    },
+    "Untitled-1.txt": {
+      "total_segments": 29,
+      "line_items": 3,
+      "key_segments": [
+        "ST",
+        "BEG",
+        "CUR",
+        "REF",
+        "PER",
+        "ITD",
+        "DTM",
+        "TD5",
+        "N9",
+        "MSG",
+        "N1",
+        "N3",
+        "N4",
+        "PO1",
+        "CTP",
+        "PID",
+        "AMT",
+        "SE"
+      ],
+      "has_critical_data": {
+        "has_po_number": true,
+        "has_po_date": true,
+        "has_line_items": true,
+        "has_buyer_info": false,
+        "has_amounts": true,
+        "has_delivery_info": true
+      }
+    }
+  }
+}
